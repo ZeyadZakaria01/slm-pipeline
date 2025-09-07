@@ -1,0 +1,19 @@
+{
+    "target_domain": "Generative AI",
+    "use_case": "QA",
+    "hf_token": "<HF_TOKEN>",
+    "model_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "sources": {
+        "youtube": [
+            "https://www.youtube.com/watch?v=rwF-X5STYks",
+            "https://www.youtube.com/watch?v=2IK3DFHRFfw"
+        ],
+        "urls": [
+            "https://aws.amazon.com/what-is/generative-ai/",
+            "https://research.ibm.com/blog/what-is-generative-AI"
+        ],
+        "pdfs": [
+            "data/pdfs/Generative_AI_An_In-depth_Exploration_of_Methods_U.pdf"
+        ]
+    }
+}
